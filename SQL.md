@@ -2,7 +2,7 @@ O documento a seguir conterá o básico de SQL.
 
 ---
 
-# Criar base de dados • `CREATE DATABASE`
+# ✔️ Criar base de dados • `CREATE DATABASE`
 
 Para criar uma **base de dados**, usa-se o comando `CREATE DATABASE`, por exemplo:
 
@@ -20,7 +20,7 @@ DEFAULT COLLATE utf8_general_ci;
 
 ---
 
-# Criar tabela • `CREATE TABLE`
+# ✔️ Criar tabela • `CREATE TABLE`
 
 Para criar uma **tabela**, usa-se o comando `CREATE TABLE`, por exemplo:
 
