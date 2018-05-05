@@ -15,7 +15,7 @@ Para criar uma **base de dados**, usa-se o comando `CREATE DATABASE`, por exempl
 CREATE DATABASE db_name
 ```
 
-Você também pode adicionar parâmetros de opções relativas ao _character encoding_:
+Você também pode adicionar parâmetros de opções relativos ao _character encoding_:
 
 ```sql
 CREATE DATABASE db_name
