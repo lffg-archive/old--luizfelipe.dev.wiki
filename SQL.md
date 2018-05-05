@@ -1,5 +1,3 @@
-# SQL
-
 O documento a seguir conterá o básico de SQL.
 
 ---
