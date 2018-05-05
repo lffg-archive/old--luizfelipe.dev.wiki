@@ -1,5 +1,10 @@
 O documento a seguir conterá o básico de SQL.
 
+Índice:
+
+1. [Criar base de dados](https://github.com/lffg/lffg.github.io/wiki/SQL#%EF%B8%8F-criar-base-de-dados--create-database)
+2. [Criar tabela](https://github.com/lffg/lffg.github.io/wiki/SQL#%EF%B8%8F-criar-tabela--create-table)
+
 ---
 
 # ✔️ Criar base de dados • `CREATE DATABASE`
