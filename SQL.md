@@ -41,3 +41,6 @@ gender enum('M', 'F'),
 PRIMARY KEY (id)
 ) DEFAULT CHARSET = utf8;
 ```
+
+- Para saber mais sobre os tipos, [leia aqui](https://www.w3schools.com/sql/sql_datatypes.asp).
+- Para saber mais sobre _constraints_, [leia aqui](https://www.w3schools.com/sql/sql_constraints.asp).
